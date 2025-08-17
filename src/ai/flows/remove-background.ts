@@ -49,7 +49,7 @@ const removeBackgroundFlow = ai.defineFlow(
       model: 'googleai/gemini-2.0-flash-preview-image-generation',
       prompt: [
         {media: {url: input.photoDataUri}},
-        {text: 'Precisely remove the background from this image, ensuring the main subject is perfectly isolated with clean, sharp edges. The resulting image should have a fully transparent background.'},
+        {text: 'You are an expert graphic designer specializing in image editing. Your task is to meticulously remove the background from the provided image. The main subject must be perfectly and cleanly isolated, with sharp, high-quality edges. Pay close attention to fine details like hair or fur. The final output must be an image of the subject with a completely transparent background.'},
       ],
       config: {
         responseModalities: ['TEXT', 'IMAGE'], // MUST provide both TEXT and IMAGE, IMAGE only won't work
